@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahsulotlar | Stayle_me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Stayle_me</h1>
+    <nav>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="about.html">Biz haqimizda</a>
+        <a href="products.html">Mahsulotlar</a>
+        <a href="contact.html">Aloqa</a>
+        <a href="delivery.html">Yetkazib berish</a>
+    </nav>
+</header>
+
+<section class="products">
+    <h2>Bizning mahsulotlar</h2>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500" alt="Futbolka">
+        <h3>Futbolka</h3>
+        <p>120 000 so'm</p>
+        <button onclick="orderProduct('Futbolka')">
+            Buyurtma berish
+        </button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=500" alt="Shim">
+        <h3>Shim</h3>
+        <p>250 000 so'm</p>
+        <button onclick="orderProduct('Shim')">
+            Buyurtma berish
+        </button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Krossovka">
+        <h3>Krossovka</h3>
+        <p>350 000 so'm</p>
+        <button onclick="orderProduct('Krossovka')">
+            Buyurtma berish
+        </button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
